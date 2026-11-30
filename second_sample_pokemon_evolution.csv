@@ -1,0 +1,16 @@
+﻿id,stage,img,name
+1,1,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png,bulbasaur
+1,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/2.png,ivysaur
+1,3,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/3.png,venusaur
+10,1,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/172.png,pichu
+10,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png,pikachu
+10,3,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/26.png,raichu
+67,1,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png,eevee
+67,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/134.png,vaporeon
+67,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/135.png,jolteon
+67,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/136.png,flareon
+67,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/196.png,espeon
+67,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/197.png,umbreon
+67,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/470.png,leafeon
+67,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/471.png,glaceon
+67,2,https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/700.png,sylveon
