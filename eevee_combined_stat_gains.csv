@@ -1,0 +1,9 @@
+from_pokemon,to_pokemon,hp_gain,combined_attack_gain,combined_defense_gain,speed_gain,total_positive_gain
+eevee,vaporeon,75,75,40,10,200
+eevee,jolteon,10,75,40,75,200
+eevee,flareon,10,125,55,10,200
+eevee,espeon,10,95,40,55,200
+eevee,umbreon,40,25,125,10,200
+eevee,leafeon,10,70,80,40,200
+eevee,glaceon,10,90,90,10,200
+eevee,sylveon,40,75,80,5,200
